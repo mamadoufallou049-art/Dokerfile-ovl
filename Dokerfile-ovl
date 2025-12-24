@@ -1,0 +1,7 @@
+echo "# Dokerfile-ovl" >> README.md 
+git init 
+git add README.md 
+git commit -m "premier commit" 
+git branch -M main 
+git remote add origin https://github.com/mamadoufallou049-art/Dokerfile-ovl.git
+ git push -u origin main
